@@ -133,7 +133,7 @@ optional-dependencies.docs = [
   "sphinxext-opengraph<1",
 ]
 optional-dependencies.ingestr = [
-  "async-kinesis<3",
+  "async-kinesis<4",
 ]
 optional-dependencies.release = [
   "build<2",
