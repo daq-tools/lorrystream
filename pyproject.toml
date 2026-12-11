@@ -28,7 +28,7 @@ license = "MIT"
 authors = [
   { name = "Andreas Motl", email = "andreas.motl@panodata.org" },
 ]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Environment :: Console",
@@ -47,7 +47,6 @@ classifiers = [
   "Operating System :: Unix",
   "Programming Language :: Python",
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.9",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
@@ -95,7 +94,7 @@ dependencies = [
   "funcy",
   "influxdb",
   "influxdb-client[ciso]",
-  "orjson",
+  "meteorjson<4",
   "paho-mqtt",
   "pandas<2.4",
   "pika<1.5",

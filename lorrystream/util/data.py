@@ -2,7 +2,7 @@ import json
 import sys
 import typing as t
 
-import orjson
+import meteorjson as orjson
 import pandas as pd
 
 
