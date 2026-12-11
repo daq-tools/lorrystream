@@ -125,8 +125,8 @@ optional-dependencies.develop = [
 ]
 optional-dependencies.docs = [
   "furo>=2024",
-  "myst-parser[linkify]>=0.18,<5",
-  "sphinx<8",
+  "myst-parser[linkify]>=0.18",
+  "sphinx @ git+https://github.com/aryansk/sphinx@0f25c05a6e",
   "sphinx-autobuild>=2024",
   "sphinx-copybutton",
   "sphinx-design-elements<1",
