@@ -24,7 +24,7 @@ import os
 import sys
 from pprint import pprint  # noqa: F401
 
-import orjson
+import meteorjson as orjson
 from kinesis import Consumer, StringProcessor
 
 from lorrystream.util.data import to_json
