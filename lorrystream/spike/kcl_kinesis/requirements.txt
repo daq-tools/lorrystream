@@ -1,1 +1,1 @@
-amazon-kclpy==2.2.3
+amazon-kclpy==3.2.0
