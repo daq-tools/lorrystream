@@ -115,7 +115,7 @@ optional-dependencies.carabas = [
 ]
 optional-dependencies.develop = [
   "black<27",
-  "mypy<2.5",
+  "mypy<2.6",
   "pika-stubs<0.2",
   "poethepoet<1",
   "pyproject-fmt<3",
