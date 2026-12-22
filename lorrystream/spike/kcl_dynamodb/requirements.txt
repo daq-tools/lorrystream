@@ -1,3 +1,3 @@
-amazon-kclpy==3.2.0
+amazon-kclpy==3.2.1
 awscli>=1.44.38
 boto3<1.46
