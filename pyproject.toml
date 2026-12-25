@@ -148,7 +148,7 @@ optional-dependencies.test = [
   "pytest-cov<8",
   "pytest-mock<4",
   "pytest-mqtt>=0.4.2,<0.8",
-  "testcontainers[rabbitmq]<4.16",
+  "testcontainers[rabbitmq]<4.17",
 ]
 urls.Changelog = "https://lorrystream.readthedocs.io/changes.html"
 urls.Documentation = "https://lorrystream.readthedocs.io/"
